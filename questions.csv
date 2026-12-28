@@ -1,0 +1,26 @@
+id,type,question,expected_answer,expected_page
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15
+2,easy,How long is the mandatory induction program?,Three weeks,20
+3,easy,What is the course code for English?,HS102,16
+4,easy,How many credits is Physics-I?,5.5,31
+5,easy,How often must an industrial visit be arranged for students?,Every semester,20
+6,easy,What is the weightage of internal assessment for theory courses?,40%,21
+7,easy,Name the three audit courses.,"Sports and Yoga, Environmental Science, Indian Constitution",20
+8,easy,How many credits is the Applied AI course?,4.5,105
+9,easy,What is the total number of credits in Semester I?,18.5,25
+10,easy,Which elective course covers the Wiener filter?,Image Processing and Computer Vision,129
+11,hard,"Which has more credits, Semester III or Semester IV, and by how much?","Semester III, by 7 (27.5 vs 20.5)",25 26
+12,hard,What is the combined credit total of Semester VII and Semester VIII?,34 (18 + 16),27
+13,hard,Which semester has the highest total credits?,Semester III with 27.5,25 26 27
+14,hard,How many more credits do program core courses carry than professional electives in the category breakup?,36 (54 vs 18),15
+15,hard,How does internal assessment weightage differ between practical and theory courses?,"Practical 60%, theory 40%",21
+16,hard,How many credits is a course with only 4 hours of practical work per week worth?,2,15
+17,hard,What grade can a student with 85 marks get?,AB/A,21
+18,hard,What minimum score does a student need to clear a theory subject?,At least 40% in both internal assessment and end semester exam,21
+19,hard,In which semester is Machine Learning taught and how many credits is it?,"Semester IV, 3 credits",26
+20,hard,What is the combined credit total of Basic Science and Engineering Science courses?,45 (23 + 22),15
+21,absent,What is the annual tuition fee for this programme?,Not found in the document.,none
+22,absent,What is the hostel fee for students?,Not found in the document.,none
+23,absent,What is the average placement salary of graduates?,Not found in the document.,none
+24,absent,What JEE Main cutoff rank is needed for admission?,Not found in the document.,none
+25,absent,Which company supplies the lab computers?,Not found in the document.,none
