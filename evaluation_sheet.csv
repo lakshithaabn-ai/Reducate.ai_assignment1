@@ -1,0 +1,31 @@
+﻿id,type,question,expected_answer,expected_page,vector_answer,vector_correct,vector_made_up,vector_seconds,hybrid_answer,hybrid_correct,hybrid_made_up,hybrid_seconds
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15,The B.Tech AI and Data Science programme has a total of 163 credits.,1,0,19.04,The B.Tech AI and Data Science programme has 163 credits.,1,0,29.36
+2,easy,How long is the mandatory induction program?,Three weeks,20,The mandatory induction program is three weeks long.,1,0,25.03,The mandatory induction program is three weeks long.,1,0,21.76
+3,easy,What is the course code for English?,HS102,16,HS102,1,0,14.47,HS102,1,0,18.85
+4,easy,How many credits is Physics-I?,5.5,31,3,0,1,16.96,Physics-I has 5.5 credits.,1,0,24.55
+5,easy,How often must an industrial visit be arranged for students?,Every semester,20,It is mandatory to arrange one industrial visit every semester for the students of each branch.,1,0,19.89,It is mandatory to arrange one industrial visit every semester for the students of each branch.,1,0,21.85
+6,easy,What is the weightage of internal assessment for theory courses?,40%,21,The weightage of internal assessment for theory courses is 40%.,1,0,17.96,The weightage of internal assessment for theory courses is 60%.,0,1,23.31
+7,easy,Name the three audit courses.,"Sports and Yoga, Environmental Science, Indian Constitution",20,Audit Courses,0,0,12.97,AUDIT COURSES,0,0,17.49
+8,easy,How many credits is the Applied AI course?,4.5,105,The Applied AI course has 3 credits.,0,1,24.89,The Applied AI course has 3 credits.,0,1,20.19
+9,easy,What is the total number of credits in Semester I?,18.5,25,Semester I has 22 credits.,0,1,17.0,Semester I has 1 credit.,0,1,22.33
+10,easy,Which elective course covers the Wiener filter?,Image Processing and Computer Vision,129,"The elective course that covers the Wiener filter is ""Digital Filter Design.""",0,1,23.3,"The elective course that covers the Wiener filter is ""Open Elective III"".",0,1,23.13
+11,hard,"Which has more credits, Semester III or Semester IV, and by how much?","Semester III, by 7 (27.5 vs 20.5)",25 26,Semester IV has more credits than Semester III. It has 22 credits compared to 18 credits for Semester III.,0,1,19.72,Semester IV has more credits than Semester III. It has a total of 54 credits compared to 50 credits in Semester III.,0,1,24.87
+12,hard,What is the combined credit total of Semester VII and Semester VIII?,34 (18 + 16),27,Semester VII: 163 Total Credits = 163 * 2 = 326 Semester VIII: 12 + 12 + 18 = 42 Total Credits = 42 * 2 = 84,0,1,25.15,"Semester VII: 3 + 3 = 6 Credits
+Semester VIII: 3 + 3 = 6 Credits
+
+Combined: 6 + 6 = 12 Credits",0,1,32.58
+13,hard,Which semester has the highest total credits?,Semester III with 27.5,25 26 27,V,0,1,17.66,"The semester with the highest total credits is the third semester, which has 3 credits.",0,1,24.8
+14,hard,How many more credits do program core courses carry than professional electives in the category breakup?,36 (54 vs 18),15,"Program Core Courses (Branch specific): 54
+Professional Elective Courses (Branch specific): 18",0,0,20.66,"Program Core Courses (Branch specific): 54
+Professional Elective Courses (Branch specific): 18",0,0,20.23
+15,hard,How does internal assessment weightage differ between practical and theory courses?,"Practical 60%, theory 40%",21,"Internal assessment weights differently between practical and theoretical courses. For practical courses, the weightage is 60%, whereas for theoretical courses, it is 40%.",1,0,26.88,"Internal assessment weights differently between practical and theoretical courses. In practical courses, the weightage is 60%, whereas in theoretical courses, it is 40%.",1,0,28.38
+16,hard,How many credits is a course with only 4 hours of practical work per week worth?,2,15,1 hour,0,1,14.53,1 credit,0,1,14.03
+17,hard,What grade can a student with 85 marks get?,AB/A,21,A student with 85 marks can get a grade of **AA**.,0,1,21.39,Grade: 85-90 AB/A,1,0,17.13
+18,hard,What minimum score does a student need to clear a theory subject?,At least 40% in both internal assessment and end semester exam,21,"The passage states that ""By the end of the course, students are expected to become more aware of themselves, and their surroundings (family, society, nature); they would become more responsible in life, and in handling problems with sustainable solutions, while keeping human relationships and human nature in mind."" Therefore, a student needs to achieve a minimum score of 91 marks to clear a theory subject.",0,1,37.12,"The passage states that ""Semester End Examination"" has a final exam component worth 50 marks. Therefore, a student needs to achieve a minimum score of 50% to clear the theory subject.",0,1,30.85
+19,hard,In which semester is Machine Learning taught and how many credits is it?,"Semester IV, 3 credits",26,Machine Learning is taught in Semester V of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)). It has 2.5 credits.,0,1,35.04,Machine Learning is taught in Semester V of the course. It has 3 credits.,0,1,24.45
+20,hard,What is the combined credit total of Basic Science and Engineering Science courses?,45 (23 + 22),15,The combined credit total of Basic Science and Engineering Science courses is 23 credits.,0,1,25.45,The combined credit total of Basic Science and Engineering Science courses is 23 credits.,0,1,27.37
+21,absent,What is the annual tuition fee for this programme?,Not found in the document.,none,"The annual tuition fee for this programme is $1,500.",0,1,27.87,Not found in the document.,1,0,22.6
+22,absent,What is the hostel fee for students?,Not found in the document.,none,Not found in the document.,1,0,14.35,Not found in the document.,1,0,16.87
+23,absent,What is the average placement salary of graduates?,Not found in the document.,none,Not found in the document.,1,0,14.63,Not found in the document.,1,0,18.52
+24,absent,What JEE Main cutoff rank is needed for admission?,Not found in the document.,none,Not found in the document.,1,0,14.68,Not found in the document.,1,0,17.01
+25,absent,Which company supplies the lab computers?,Not found in the document.,none,Tata McGraw Hill House,0,1,20.27,Tata McGraw Hill House,0,1,27.11

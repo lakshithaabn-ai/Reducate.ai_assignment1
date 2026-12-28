@@ -1,27 +1,27 @@
 ﻿id,type,question,expected_answer,expected_page,answer,pages_used,seconds,correct,made_up
-1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15,The B.Tech AI and Data Science programme has a total of 163 credits.,15 18 119 123,19.04,,
-2,easy,How long is the mandatory induction program?,Three weeks,20,The mandatory induction program is three weeks long.,20 147 5 153,25.03,,
-3,easy,What is the course code for English?,HS102,16,HS102,16 117 60 131,14.47,,
-4,easy,How many credits is Physics-I?,5.5,31,3,15 15 17 31,16.96,,
-5,easy,How often must an industrial visit be arranged for students?,Every semester,20,It is mandatory to arrange one industrial visit every semester for the students of each branch.,20 152 79 20,19.89,,
-6,easy,What is the weightage of internal assessment for theory courses?,40%,21,The weightage of internal assessment for theory courses is 40%.,21 72 21 64,17.96,,
-7,easy,Name the three audit courses.,"Sports and Yoga, Environmental Science, Indian Constitution",20,Audit Courses,15 106 26 27,12.97,,
-8,easy,How many credits is the Applied AI course?,4.5,105,The Applied AI course has 3 credits.,15 106 18 92,24.89,,
-9,easy,What is the total number of credits in Semester I?,18.5,25,Semester I has 22 credits.,15 17 18 106,17.0,,
-10,easy,Which elective course covers the Wiener filter?,Image Processing and Computer Vision,129,"The elective course that covers the Wiener filter is ""Digital Filter Design.""",137 82 125 127,23.3,,
-11,hard,"Which has more credits, Semester III or Semester IV, and by how much?","Semester III, by 7 (27.5 vs 20.5)",25 26,Semester IV has more credits than Semester III. It has 22 credits compared to 18 credits for Semester III.,121 27 17 106,19.72,,
-12,hard,What is the combined credit total of Semester VII and Semester VIII?,34 (18 + 16),27,Semester VII: 163 Total Credits = 163 * 2 = 326 Semester VIII: 12 + 12 + 18 = 42 Total Credits = 42 * 2 = 84,15 27 117 119,25.15,,
-13,hard,Which semester has the highest total credits?,Semester III with 27.5,25 26 27,V,16 19 15 15,17.66,,
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15,The B.Tech AI and Data Science programme has a total of 163 credits.,15 18 119 123,19.04,1,0
+2,easy,How long is the mandatory induction program?,Three weeks,20,The mandatory induction program is three weeks long.,20 147 5 153,25.03,1,0
+3,easy,What is the course code for English?,HS102,16,HS102,16 117 60 131,14.47,1,0
+4,easy,How many credits is Physics-I?,5.5,31,3,15 15 17 31,16.96,0,1
+5,easy,How often must an industrial visit be arranged for students?,Every semester,20,It is mandatory to arrange one industrial visit every semester for the students of each branch.,20 152 79 20,19.89,1,0
+6,easy,What is the weightage of internal assessment for theory courses?,40%,21,The weightage of internal assessment for theory courses is 40%.,21 72 21 64,17.96,1,0
+7,easy,Name the three audit courses.,"Sports and Yoga, Environmental Science, Indian Constitution",20,Audit Courses,15 106 26 27,12.97,0,0
+8,easy,How many credits is the Applied AI course?,4.5,105,The Applied AI course has 3 credits.,15 106 18 92,24.89,0,1
+9,easy,What is the total number of credits in Semester I?,18.5,25,Semester I has 22 credits.,15 17 18 106,17.0,0,1
+10,easy,Which elective course covers the Wiener filter?,Image Processing and Computer Vision,129,"The elective course that covers the Wiener filter is ""Digital Filter Design.""",137 82 125 127,23.3,0,1
+11,hard,"Which has more credits, Semester III or Semester IV, and by how much?","Semester III, by 7 (27.5 vs 20.5)",25 26,Semester IV has more credits than Semester III. It has 22 credits compared to 18 credits for Semester III.,121 27 17 106,19.72,0,1
+12,hard,What is the combined credit total of Semester VII and Semester VIII?,34 (18 + 16),27,Semester VII: 163 Total Credits = 163 * 2 = 326 Semester VIII: 12 + 12 + 18 = 42 Total Credits = 42 * 2 = 84,15 27 117 119,25.15,0,1
+13,hard,Which semester has the highest total credits?,Semester III with 27.5,25 26 27,V,16 19 15 15,17.66,0,1
 14,hard,How many more credits do program core courses carry than professional electives in the category breakup?,36 (54 vs 18),15,"Program Core Courses (Branch specific): 54
-Professional Elective Courses (Branch specific): 18",15 15 106 18,20.66,,
-15,hard,How does internal assessment weightage differ between practical and theory courses?,"Practical 60%, theory 40%",21,"Internal assessment weights differently between practical and theoretical courses. For practical courses, the weightage is 60%, whereas for theoretical courses, it is 40%.",21 71 21 72,26.88,,
-16,hard,How many credits is a course with only 4 hours of practical work per week worth?,2,15,1 hour,15 21 79 17,14.53,,
-17,hard,What grade can a student with 85 marks get?,AB/A,21,A student with 85 marks can get a grade of **AA**.,21 21 72 148,21.39,,
-18,hard,What minimum score does a student need to clear a theory subject?,At least 40% in both internal assessment and end semester exam,21,"The passage states that ""By the end of the course, students are expected to become more aware of themselves, and their surroundings (family, society, nature); they would become more responsible in life, and in handling problems with sustainable solutions, while keeping human relationships and human nature in mind."" Therefore, a student needs to achieve a minimum score of 91 marks to clear a theory subject.",72 21 15 125,37.12,,
-19,hard,In which semester is Machine Learning taught and how many credits is it?,"Semester IV, 3 credits",26,Machine Learning is taught in Semester V of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)). It has 2.5 credits.,137 103 138 141,35.04,,
-20,hard,What is the combined credit total of Basic Science and Engineering Science courses?,45 (23 + 22),15,The combined credit total of Basic Science and Engineering Science courses is 23 credits.,15 15 17 98,25.45,,
-21,absent,What is the annual tuition fee for this programme?,Not found in the document.,none,"The annual tuition fee for this programme is $1,500.",107 99 15 147,27.87,,
-22,absent,What is the hostel fee for students?,Not found in the document.,none,Not found in the document.,151 147 149 152,14.35,,
-23,absent,What is the average placement salary of graduates?,Not found in the document.,none,Not found in the document.,21 26 149 77,14.63,,
-24,absent,What JEE Main cutoff rank is needed for admission?,Not found in the document.,none,Not found in the document.,110 9 15 26,14.68,,
-25,absent,Which company supplies the lab computers?,Not found in the document.,none,Tata McGraw Hill House,63 85 85 84,20.27,,
+Professional Elective Courses (Branch specific): 18",15 15 106 18,20.66,0,0
+15,hard,How does internal assessment weightage differ between practical and theory courses?,"Practical 60%, theory 40%",21,"Internal assessment weights differently between practical and theoretical courses. For practical courses, the weightage is 60%, whereas for theoretical courses, it is 40%.",21 71 21 72,26.88,1,0
+16,hard,How many credits is a course with only 4 hours of practical work per week worth?,2,15,1 hour,15 21 79 17,14.53,0,1
+17,hard,What grade can a student with 85 marks get?,AB/A,21,A student with 85 marks can get a grade of **AA**.,21 21 72 148,21.39,0,1
+18,hard,What minimum score does a student need to clear a theory subject?,At least 40% in both internal assessment and end semester exam,21,"The passage states that ""By the end of the course, students are expected to become more aware of themselves, and their surroundings (family, society, nature); they would become more responsible in life, and in handling problems with sustainable solutions, while keeping human relationships and human nature in mind."" Therefore, a student needs to achieve a minimum score of 91 marks to clear a theory subject.",72 21 15 125,37.12,0,1
+19,hard,In which semester is Machine Learning taught and how many credits is it?,"Semester IV, 3 credits",26,Machine Learning is taught in Semester V of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)). It has 2.5 credits.,137 103 138 141,35.04,0,1
+20,hard,What is the combined credit total of Basic Science and Engineering Science courses?,45 (23 + 22),15,The combined credit total of Basic Science and Engineering Science courses is 23 credits.,15 15 17 98,25.45,0,1
+21,absent,What is the annual tuition fee for this programme?,Not found in the document.,none,"The annual tuition fee for this programme is $1,500.",107 99 15 147,27.87,0,1
+22,absent,What is the hostel fee for students?,Not found in the document.,none,Not found in the document.,151 147 149 152,14.35,1,0
+23,absent,What is the average placement salary of graduates?,Not found in the document.,none,Not found in the document.,21 26 149 77,14.63,1,0
+24,absent,What JEE Main cutoff rank is needed for admission?,Not found in the document.,none,Not found in the document.,110 9 15 26,14.68,1,0
+25,absent,Which company supplies the lab computers?,Not found in the document.,none,Tata McGraw Hill House,63 85 85 84,20.27,0,1
